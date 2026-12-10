@@ -2,8 +2,8 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-200 p-4 text-center">
-      <p>© 2026 Hyperlocal Food Rescue. All rights reserved.</p>
+    <footer className="bg-white border-t border-gray-200 px-6 py-3 text-xs text-gray-500 text-center">
+      © 2026 Hyperlocal Food Rescue — Community Surplus Sharing Network
     </footer>
   )
 }
